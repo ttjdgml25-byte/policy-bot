@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 12:03",
+ "updated": "2026-12-01 19:20",
  "items": {
   "WLF00000781": {
    "title": "여성청소년 생리용품 지원",
@@ -1201,6 +1201,10 @@
    "title": "장애인 자립지원 시범사업",
    "first_seen": ""
   },
+  "WLF00001183": {
+   "title": "다문화보육료지원",
+   "first_seen": ""
+  },
   "WLF00006251": {
    "title": "중증장애인확인서 발급",
    "first_seen": ""
@@ -1595,10 +1599,6 @@
   },
   "WLF00003179": {
    "title": "긴급복지 의료지원",
-   "first_seen": ""
-  },
-  "WLF00001183": {
-   "title": "다문화보육료지원",
    "first_seen": ""
   },
   "WLF00006282": {
@@ -6048,6 +6048,20 @@
    "is_new": false
   },
   {
+   "id": "WLF00001183",
+   "title": "다문화보육료지원",
+   "desc": "어린이집을 이용하는 다문화 가정의 영유아 자녀에게 보육료를 지원하여 부모의 양육에 대한 부담을 덜고, 부모가 원활한 경제활동을 할 수 있도록 돕습니다.",
+   "thema": "보육",
+   "dept": "교육부",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001183&wlfareInfoReldBztpCd=01",
+   "provide": "전자바우처(바우처)",
+   "cycle": "월",
+   "online": "N",
+   "regdate": "20210903",
+   "first_seen": "",
+   "is_new": false
+  },
+  {
    "id": "WLF00006251",
    "title": "중증장애인확인서 발급",
    "desc": "「장애인고용촉진 및 직업재활법」 상 중증장애인 여부를 확인하는 서류로서, 중증장애인여부를 '중증장애인 확인서'로 별도 확인할 수 있습니다.",
@@ -7428,20 +7442,6 @@
    "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003179&wlfareInfoReldBztpCd=01",
    "provide": "현물지급",
    "cycle": "1회성",
-   "online": "N",
-   "regdate": "20210903",
-   "first_seen": "",
-   "is_new": false
-  },
-  {
-   "id": "WLF00001183",
-   "title": "다문화보육료지원",
-   "desc": "어린이집을 이용하는 다문화 가정의 영유아 자녀에게 보육료를 지원하여 부모의 양육에 대한 부담을 덜고, 부모가 원활한 경제활동을 할 수 있도록 돕습니다.",
-   "thema": "보육",
-   "dept": "교육부",
-   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001183&wlfareInfoReldBztpCd=01",
-   "provide": "전자바우처(바우처)",
-   "cycle": "월",
    "online": "N",
    "regdate": "20210903",
    "first_seen": "",
