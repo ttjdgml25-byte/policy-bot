@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 11:57",
+ "updated": "2026-12-08 16:21",
  "items": {
   "WLF00000781": {
    "title": "여성청소년 생리용품 지원",
@@ -1201,6 +1201,10 @@
    "title": "장애인 자립지원 시범사업",
    "first_seen": ""
   },
+  "WLF00005858": {
+   "title": "임신 사전건강관리 지원사업",
+   "first_seen": ""
+  },
   "WLF00001183": {
    "title": "다문화보육료지원",
    "first_seen": ""
@@ -1211,10 +1215,6 @@
   },
   "WLF00006212": {
    "title": "환경오염피해 구제급여",
-   "first_seen": ""
-  },
-  "WLF00005858": {
-   "title": "임신 사전건강관리 지원사업",
    "first_seen": ""
   },
   "WLF00003178": {
@@ -6048,6 +6048,20 @@
    "is_new": false
   },
   {
+   "id": "WLF00005858",
+   "title": "임신 사전건강관리 지원사업",
+   "desc": "임신 및 출산에 장애가 될 수 있는 건강위험요인의 조기 발견 기회를 제공하고, 임신전 건강관리를 위한 의료.보건학적 지원을 통해 건강한 임신 출산 환경을 조성합니다.",
+   "thema": "임신·출산,서민금융",
+   "dept": "보건복지부",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005858&wlfareInfoReldBztpCd=01",
+   "provide": "현금지급",
+   "cycle": "1회성",
+   "online": "N",
+   "regdate": "20250422",
+   "first_seen": "",
+   "is_new": false
+  },
+  {
    "id": "WLF00001183",
    "title": "다문화보육료지원",
    "desc": "어린이집을 이용하는 다문화 가정의 영유아 자녀에게 보육료를 지원하여 부모의 양육에 대한 부담을 덜고, 부모가 원활한 경제활동을 할 수 있도록 돕습니다.",
@@ -6086,20 +6100,6 @@
    "cycle": "수시",
    "online": "N",
    "regdate": "20260313",
-   "first_seen": "",
-   "is_new": false
-  },
-  {
-   "id": "WLF00005858",
-   "title": "임신 사전건강관리 지원사업",
-   "desc": "임신 및 출산에 장애가 될 수 있는 건강위험요인의 조기 발견 기회를 제공하고, 임신전 건강관리를 위한 의료.보건학적 지원을 통해 건강한 임신 출산 환경을 조성합니다.",
-   "thema": "임신·출산,서민금융",
-   "dept": "보건복지부",
-   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005858&wlfareInfoReldBztpCd=01",
-   "provide": "현금지급",
-   "cycle": "1회성",
-   "online": "N",
-   "regdate": "20250422",
    "first_seen": "",
    "is_new": false
   },
