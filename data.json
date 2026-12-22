@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:51",
+ "updated": "2026-12-22 11:57",
  "items": {
   "WLF00000781": {
    "title": "여성청소년 생리용품 지원",
@@ -801,6 +801,10 @@
    "title": "버팀목전세자금대출",
    "first_seen": ""
   },
+  "WLF00004669": {
+   "title": "재외국민긴급지원비",
+   "first_seen": ""
+  },
   "WLF00004639": {
    "title": "전기요금 복지할인",
    "first_seen": ""
@@ -1059,10 +1063,6 @@
   },
   "WLF00001177": {
    "title": "장기요양 본인부담금 감경",
-   "first_seen": ""
-  },
-  "WLF00004669": {
-   "title": "재외국민긴급지원비",
    "first_seen": ""
   },
   "WLF00004647": {
@@ -4648,6 +4648,20 @@
    "is_new": false
   },
   {
+   "id": "WLF00004669",
+   "title": "재외국민긴급지원비",
+   "desc": "해외에서의 사건, 사고로부터 재외국민을 긴급히 보호할 필요가 있는 경우, 영사조력 과정의 비용을 지원합니다.",
+   "thema": "안전·위기,교육",
+   "dept": "외교부",
+   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004669&wlfareInfoReldBztpCd=01",
+   "provide": "기타",
+   "cycle": "1회성",
+   "online": "N",
+   "regdate": "20220607",
+   "first_seen": "",
+   "is_new": false
+  },
+  {
    "id": "WLF00004639",
    "title": "전기요금 복지할인",
    "desc": "기초생활수급자, 차상위계층, 기초연금수급자, 장애인, 국가유공자의 전기요금 부담을 경감하고자 요금감면을 지원합니다.",
@@ -5554,20 +5568,6 @@
    "cycle": "월",
    "online": "N",
    "regdate": "20210903",
-   "first_seen": "",
-   "is_new": false
-  },
-  {
-   "id": "WLF00004669",
-   "title": "재외국민긴급지원비",
-   "desc": "해외에서의 사건, 사고로부터 재외국민을 긴급히 보호할 필요가 있는 경우, 영사조력 과정의 비용을 지원합니다.",
-   "thema": "안전·위기,교육",
-   "dept": "외교부",
-   "link": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004669&wlfareInfoReldBztpCd=01",
-   "provide": "기타",
-   "cycle": "1회성",
-   "online": "N",
-   "regdate": "20220607",
    "first_seen": "",
    "is_new": false
   },
